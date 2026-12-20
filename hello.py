@@ -1,2 +1,2 @@
-print("hello this is my jenkins tutorial V1.23")
+print("hello this is my jenkins tutorial V2.0")
 
